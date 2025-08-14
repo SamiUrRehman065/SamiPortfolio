@@ -120,3 +120,158 @@ html, body {
     .resume-btn:hover {
         transform: scale(1.05);
     }
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    width: 90vw;
+    height: 85vh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+
+}
+
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start; /* Align text to the left */
+    padding-left: 5vw;
+    text-align: left;
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+
+.hero-name {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.cursor {
+    display: inline-block;
+    font-weight: bold;
+    color: #6a11cb;
+    animation: blink 0.7s steps(1) infinite;
+}
+.typed-text {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+    white-space: nowrap;
+}
+
+.typed-text.visible {
+    opacity: 1;
+}
+
+
+
+@keyframes blink {
+    0%, 50% {
+        opacity: 1;
+    }
+
+    51%, 100% {
+        opacity: 0;
+    }
+}
+
+.tagline-text {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+    white-space: nowrap;
+}
+
+.tagline-text.visible {
+    opacity: 1;
+}
+
+.tagline-cursor {
+    display: inline-block;
+    font-weight: bold;
+    color: #6a11cb;
+    animation: blink 0.7s steps(1) infinite;
+}
+
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.primary-btn {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+}
+
+.secondary-btn {
+    border: 2px solid #6a11cb;
+    color: #6a11cb;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.hero-image {
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    transition: transform 0.3s ease;
+    -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+}
+
+
+.hero-image:hover {
+    transform: translateY(-5px);
+}
+
+.hero-buttons a {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: slideIn 0.6s ease-out forwards;
+}
+
+.hero-buttons a:nth-child(1) {
+    animation-delay: 0.6s;
+}
+
+.hero-buttons a:nth-child(2) {
+    animation-delay: 0.9s;
+}
+
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
