@@ -16,6 +16,7 @@ html, body {
         font-size: 16px;
     }
 }
+
 .btn:focus,
 .btn:active:focus,
 .btn-link.nav-link:focus,
@@ -23,6 +24,7 @@ html, body {
 .form-check-input:focus {
     box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #6a11cb;
 }
+
 .custom-navbar {
     display: flex;
     justify-content: center;
@@ -52,12 +54,42 @@ html, body {
 }
 
 .logo {
+    position: relative;
+    cursor: pointer;
     background: linear-gradient(to right, #6a11cb, #2575fc);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     border: 2px solid #6a11cb;
     font-weight: bold;
+    font-size: large;
 }
+
+
+    .logo::after {
+        content: attr(data-name);
+        position: absolute;
+        bottom: -2.2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #6a11cb;
+        color: white;
+        padding: 0.3rem 0.6rem;
+        border-radius: 6px;
+        font-size: 0.75rem;
+        white-space: nowrap;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+        z-index: 10;
+        -webkit-text-fill-color: initial;
+        background-clip: initial;
+    }
+
+
+    .logo:hover::after {
+        opacity: 1;
+    }
+
 
 .navbar-links {
     display: flex;
@@ -67,15 +99,15 @@ html, body {
     padding: 0;
 }
 
-.navbar-links a {
+    .navbar-links a {
         color: white;
         text-decoration: none;
         font-weight: 500;
-}
+    }
 
-.navbar-links a:hover {
+        .navbar-links a:hover {
             color: #6a11cb;
-}
+        }
 
 .resume-btn {
     background: linear-gradient(to right, #6a11cb, #2575fc);
@@ -84,6 +116,7 @@ html, body {
     font-weight: bold;
     cursor: pointer;
 }
-.resume-btn:hover {
+
+    .resume-btn:hover {
         transform: scale(1.05);
-}
+    }
