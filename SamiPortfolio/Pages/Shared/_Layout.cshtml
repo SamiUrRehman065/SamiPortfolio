@@ -9,9 +9,10 @@
     <link rel="stylesheet" href="~/SamiPortfolio.styles.css" asp-append-version="true" />
 </head>
 <body>
-    <header>
+    <header class="sticky-header">
         <nav class="custom-navbar">
-            <div class="navbar-item logo" data-name="Sami Ur Rehman">SR</div>
+            <a href="#hero" class="navbar-item logo" data-name="Sami Ur Rehman">SR</a>
+
             <ul class="navbar-links">
                 <li class="navbar-item"><a href="#about">About</a></li>
                 <li class="navbar-item"><a href="#projects">Projects</a></li>
@@ -22,7 +23,7 @@
         </nav>
     </header>
     <div class="container">
-        <main role="main" class="pb-3">
+        <main role="main" >
             @RenderBody()
         </main>
     </div>

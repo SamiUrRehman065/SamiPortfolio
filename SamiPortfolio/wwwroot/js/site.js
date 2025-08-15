@@ -88,3 +88,63 @@ function taglineLoop() {
 document.addEventListener("DOMContentLoaded", () => {
     setTimeout(taglineLoop, 1000);
 });
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const track = document.querySelector('.carousel-track');
+    const prevBtn = document.querySelector('.prev');
+    const nextBtn = document.querySelector('.next');
+    const cards = document.querySelectorAll('.project-card');
+
+    let currentIndex = 0;
+
+    function getCardsPerView() {
+        // Mobile check
+        if (window.innerWidth <= 600) return 1;
+        if (window.innerWidth <= 900) return 2;
+        return 2; // Desktop
+    }
+
+    function updateCarousel() {
+        const cardsPerView = getCardsPerView();
+        const trackStyle = getComputedStyle(track);
+        const gap = parseInt(trackStyle.gap) || 32;
+
+        let cardWidth = cards[0].offsetWidth;
+
+        // Only add gap if more than one card is visible
+        if (cardsPerView > 1) {
+            cardWidth += gap;
+        }
+
+        const maxIndex = cards.length - cardsPerView;
+        if (currentIndex > maxIndex) currentIndex = maxIndex;
+
+        const offset = currentIndex * cardWidth;
+        track.style.transform = `translateX(-${offset}px)`;
+    }
+
+
+
+    nextBtn.addEventListener('click', () => {
+        const cardsPerView = getCardsPerView();
+        if ((currentIndex + cardsPerView) < cards.length) {
+            currentIndex++;
+            updateCarousel();
+        }
+    });
+
+    prevBtn.addEventListener('click', () => {
+        if (currentIndex > 0) {
+            currentIndex--;
+            updateCarousel();
+        }
+    });
+
+    window.addEventListener('resize', () => {
+        updateCarousel();
+    });
+
+    // Initial call
+    updateCarousel();
+});
