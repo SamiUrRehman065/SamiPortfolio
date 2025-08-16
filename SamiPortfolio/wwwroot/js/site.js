@@ -2,6 +2,30 @@
 // for details on configuring this project to bundle and minify static web assets.
 
 // Write your JavaScript code.
+
+
+document.addEventListener('DOMContentLoaded', function () {
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinksContainer = document.querySelector('.navbar-links-container');
+    const navLinks = document.querySelectorAll('.navbar-links a');
+
+    // Toggle menu on button click
+    menuToggle.addEventListener('click', function () {
+        navLinksContainer.classList.toggle('active');
+        // You can also add a class to the toggle button itself to animate the icon
+        menuToggle.classList.toggle('open');
+    });
+
+    // Close the menu when a link is clicked
+    navLinks.forEach(link => {
+        link.addEventListener('click', function () {
+            if (navLinksContainer.classList.contains('active')) {
+                navLinksContainer.classList.remove('active');
+                menuToggle.classList.remove('open');
+            }
+        });
+    });
+});
 const typedText = document.querySelector(".typed-text");
 const cursor = document.querySelector(".cursor");
 const textArray = ["Sami Ur Rehman "];
@@ -99,52 +123,61 @@ document.addEventListener("DOMContentLoaded", function () {
     let currentIndex = 0;
 
     function getCardsPerView() {
-        // Mobile check
-        if (window.innerWidth <= 600) return 1;
-        if (window.innerWidth <= 900) return 2;
+        if (window.innerWidth <= 768) return 1; // Use the same breakpoint as your CSS
         return 2; // Desktop
     }
 
     function updateCarousel() {
         const cardsPerView = getCardsPerView();
         const trackStyle = getComputedStyle(track);
-        const gap = parseInt(trackStyle.gap) || 32;
+        const gap = parseInt(trackStyle.gap) || 16; // Use a more reliable default gap value
 
-        let cardWidth = cards[0].offsetWidth;
+        // Calculate the width of a single card, including half of the gap
+        // (since the gap is applied between items)
+        const cardWidth = cards[0].offsetWidth;
+        const totalSlideWidth = cardWidth + gap;
 
-        // Only add gap if more than one card is visible
-        if (cardsPerView > 1) {
-            cardWidth += gap;
-        }
-
+        // Calculate the maximum index to prevent empty space
+        // This is crucial for stopping at the last slide
         const maxIndex = cards.length - cardsPerView;
-        if (currentIndex > maxIndex) currentIndex = maxIndex;
 
-        const offset = currentIndex * cardWidth;
+        if (currentIndex > maxIndex) currentIndex = maxIndex;
+        if (currentIndex < 0) currentIndex = 0;
+
+        const offset = currentIndex * totalSlideWidth;
         track.style.transform = `translateX(-${offset}px)`;
     }
 
-
-
     nextBtn.addEventListener('click', () => {
         const cardsPerView = getCardsPerView();
-        if ((currentIndex + cardsPerView) < cards.length) {
-            currentIndex++;
-            updateCarousel();
+
+        // This is the key change: increment by cardsPerView, not 1
+        currentIndex += cardsPerView;
+
+        const maxIndex = cards.length - cardsPerView;
+        if (currentIndex > maxIndex) {
+            currentIndex = maxIndex;
         }
+
+        updateCarousel();
     });
 
     prevBtn.addEventListener('click', () => {
-        if (currentIndex > 0) {
-            currentIndex--;
-            updateCarousel();
+        const cardsPerView = getCardsPerView();
+
+        // This is the key change: decrement by cardsPerView
+        currentIndex -= cardsPerView;
+
+        if (currentIndex < 0) {
+            currentIndex = 0;
         }
+
+        updateCarousel();
     });
 
     window.addEventListener('resize', () => {
         updateCarousel();
     });
 
-    // Initial call
-    updateCarousel();
+    updateCarousel(); // Initial call
 });
