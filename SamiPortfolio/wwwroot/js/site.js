@@ -194,4 +194,20 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     });
 });
+document.addEventListener('DOMContentLoaded', function () {
+    const currentPath = window.location.pathname.toLowerCase();
 
+    if (currentPath === '/privacy') {
+        // Select all header links with hash, including logo
+        const headerLinks = document.querySelectorAll('a[href^="#"]');
+
+        headerLinks.forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetHash = link.getAttribute('href');
+                // Redirect to Index with the hash
+                window.location.href = '/' + targetHash;
+            });
+        });
+    }
+});

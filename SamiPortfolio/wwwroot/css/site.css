@@ -1034,3 +1034,84 @@ html, body {
             color: #111;
             border-color: #00d8ff;
         }
+
+/* Privacy Page Styling */
+.privacy-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    background-color: #111; /* match dark theme of site */
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #f1f1f1; /* main text color */
+}
+
+.privacy-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #00bfff; /* accent color */
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.privacy-section-title {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #00bfff; /* accent color for headings */
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.privacy-text, .privacy-intro {
+    line-height: 1.8;
+    font-size: 1rem;
+    color: #ddd; /* lighter than main text */
+    margin-bottom: 20px;
+}
+
+.privacy-list {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+    .privacy-list li {
+        margin-bottom: 8px;
+    }
+
+.privacy-link {
+    color: #00bfff; /* accent color for links */
+    text-decoration: underline;
+}
+
+    .privacy-link:hover {
+        color: #00ffff; /* hover effect */
+        text-decoration: none;
+    }
+
+.privacy-footer {
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .privacy-container {
+        padding: 30px 15px;
+    }
+
+    .privacy-title {
+        font-size: 2rem;
+    }
+
+    .privacy-section-title {
+        font-size: 1.4rem;
+    }
+
+    .privacy-text, .privacy-intro {
+        font-size: 0.95rem;
+    }
+}
+
