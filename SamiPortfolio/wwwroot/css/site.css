@@ -202,8 +202,8 @@ html, body {
     flex-direction: row;
     width: 90vw;
     height: 85vh;
-/*    margin: 0;
-    padding: 0;*/
+    margin: 0;
+    padding: 0;
     overflow: hidden;
 
 }
@@ -239,6 +239,7 @@ html, body {
     margin-bottom: 1rem;
     white-space: nowrap;
     overflow: hidden;
+    display: inline-block;
 }
 
 .cursor {
@@ -248,7 +249,7 @@ html, body {
     animation: blink 0.7s steps(1) infinite;
 }
 .typed-text {
-    opacity: 0;
+
     transition: opacity 0.4s ease-in-out;
     white-space: nowrap;
 }
@@ -270,7 +271,6 @@ html, body {
 }
 
 .tagline-text {
-    opacity: 0;
     transition: opacity 0.4s ease-in-out;
     white-space: nowrap;
 }
