@@ -5,6 +5,9 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddRazorPages();
 builder.Services.AddSingleton<ProjectService>();
+builder.Services.AddSingleton<IContactService, ContactService>();
+
+
 
 var app = builder.Build();
 

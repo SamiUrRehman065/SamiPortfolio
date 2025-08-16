@@ -1,0 +1,47 @@
+﻿@model SamiPortfolio.Models.ContactMessage
+
+<section id="contact" class="contact-section about-section">
+    <h2 class="section-title" style="text-align:center;">Contact Me</h2>
+
+    <div class="contact-content-wrapper">
+        <!-- Left Info Column -->
+        <div class="contact-info-left">
+            <h3 style="color:#6a11cb;">Let's Connect!</h3>
+            <p>I'm always open to new opportunities, collaborations, or just a friendly chat. Whether you have a project in mind, a question, or simply want to say hello, feel free to reach out using the form or connect with me on social media.</p>
+            <p>I aim to respond to all inquiries as quickly as possible.</p>
+            <div class="social-links-contact">
+                <a href="https://github.com/SamiUrRehman065" target="_blank" class="btn secondary-btn">GitHub</a>
+                <a href="https://www.linkedin.com/in/samiurrehman065/" target="_blank" class="btn secondary-btn">LinkedIn</a>
+            </div>
+            <div id="formMessage"></div>
+        </div>
+
+        <!-- Right Form Column -->
+        <div class="contact-form-right">
+            <form id="contactForm" method="post" asp-page-handler="Contact">
+                <div class="form-group">
+                    <label for="Name">Name:</label>
+                    <input asp-for="Name" id="Name" class="form-control" placeholder="Your Name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="Email">Email:</label>
+                    <input asp-for="Email" type="email" id="Email" class="form-control" placeholder="Your Email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="Subject">Subject:</label>
+                    <input asp-for="Subject" id="Subject" class="form-control" placeholder="Subject" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="Message">Message:</label>
+                    <textarea asp-for="Message" id="Message" class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+
+                <button type="submit" class="btn primary-btn form-submit-btn" id="submitBtn">Send Message</button>
+                
+            </form>
+        </div>
+    </div>
+</section>

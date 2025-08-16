@@ -471,16 +471,20 @@ html, body {
 @media (max-width: 768px) {
     .about-wrapper {
         flex-direction: column; /* This already stacks the divs */
+        max-width: 100%; 
+        padding: 0 1rem; /* horizontal breathing space */
     }
 
     .about-left {
         /* Set order for "Core Skills" to appear second on mobile */
         order: 2;
+        max-width: 100%;
     }
 
     .about-right {
         /* Set order for "About Content" to appear first on mobile */
         order: 1;
+        max-width: 100%;
     }
 }
 
@@ -608,17 +612,208 @@ html, body {
 }
 
 @media (max-width: 768px) {
-    .about-wrapper, .carousel-wrapper {
+  .carousel-wrapper {
         max-width: 100%; /* full width */
         padding: 0 1rem; /* horizontal breathing space */
     }
 
-    .about-left, .about-right {
-        max-width: 100%; /* stack vertically */
-    }
 
     .project-card {
         flex: 0 0 100%; /* carousel card full width */
     }
 }
-   
+
+/* Contact Section */
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem 1rem;
+}
+
+    .contact-section .section-title {
+        text-align: center;
+        margin-bottom: 2rem;
+        padding: 0 0 2rem 0;
+    }
+
+/* Wrapper: 2 columns */
+.contact-content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 900px;
+    width: 100%;
+    justify-content: center;
+}
+
+/* Left Info Column */
+.contact-info-left {
+    flex: 1;
+    min-width: 280px;
+    color: #ccc;
+}
+
+    .contact-info-left h3 {
+        color: #6a11cb;
+        margin-bottom: 1rem;
+    }
+
+    .contact-info-left p {
+        line-height: 1.6;
+        margin-bottom: 1rem;
+    }
+
+.social-links-contact a {
+    margin-right: 0.5rem;
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* Right Form Column */
+.contact-form-right {
+    flex: 1;
+    min-width: 280px;
+}
+
+    .contact-form-right form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+/* Form groups */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+    .form-group label {
+        margin-bottom: 0.3rem;
+        font-weight: 500;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 0.6rem 0.8rem;
+        border-radius: 6px;
+        border: 1px solid #6a11cb;
+        background-color: #1f1b2e;
+        color: #e0e0e0;
+        outline: none;
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #2575fc;
+            box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #6a11cb;
+        }
+
+/* Error & success messages */
+.error-message {
+    color: #FF4C4C;
+    font-weight: bold;
+    margin-top: 0.2rem;
+    font-size: 0.9rem;
+}
+
+.success-message {
+    color: #4CAF50;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    text-align: center;
+}
+
+/* Submit button */
+.form-submit-btn {
+    align-self: center;
+    padding: 0.6rem 1.2rem;
+}
+
+/* Input & textarea focus and hover effect */
+.form-group input,
+.form-group textarea {
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid #6a11cb;
+    background-color: #1f1b2e;
+    color: #e0e0e0;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+    /* Focus (active) state */
+    .form-group input:focus,
+    .form-group textarea:focus {
+        border-color: #2575fc;
+        box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #6a11cb;
+    }
+
+    /* Hover state same as focus */
+    .form-group input:hover,
+    .form-group textarea:hover {
+        border-color: #2575fc;
+        box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #6a11cb;
+    }
+.success-message {
+    color: #4CAF50;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    padding: 8rem 0 0 0;
+}
+
+.error-message {
+    color: #FF4C4C;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    padding: 8rem 0 0 0;
+}
+.spinner {
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #6a11cb;
+    border-radius: 50%;
+    width: 14px;
+    height: 14px;
+    display: inline-block;
+    margin-left: 5px;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-content-wrapper {
+        flex-direction: column;
+        align-items:center;
+    }
+
+    .contact-info-left,
+    .contact-form-right {
+        width: 100%;
+        text-align:start;
+    }
+
+    .social-links-contact a {
+        margin-right: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+    .success-message {
+        padding: 2rem 0 0 0;
+    }
+
+    .error-message {
+        padding: 2rem 0 0 0;
+    }
+}
+

@@ -188,7 +188,7 @@ namespace SamiPortfolio.Service
                     GitHubUrl = "https://github.com/SamiUrRehman065/ComputerProgrammingJourney",
                     TechStacks = new List<TechStack>
                     {
-                        new TechStack { Name = "C++", LogoUrl = "/images/CPP.webp" },
+                        new TechStack { Name = "C++", LogoUrl = "/images/C++.webp" },
                         new TechStack { Name = "Console Applications", LogoUrl = "/images/Console.webp" },
                         new TechStack { Name = "File I/O", LogoUrl = "/images/File.webp" },
                         new TechStack { Name = "Data Structures", LogoUrl = "/images/DataStructures.webp" },

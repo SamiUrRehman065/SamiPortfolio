@@ -143,3 +143,55 @@ document.addEventListener("DOMContentLoaded", function () {
 
     updateCarousel(); // Initial call
 });
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("contactForm");
+    const formMessage = document.getElementById("formMessage");
+    const submitBtn = document.getElementById("submitBtn");
+
+    form.addEventListener("submit", async function (e) {
+        e.preventDefault(); // prevent full page reload
+        formMessage.innerHTML = "";
+
+        // Disable button and show spinner
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = 'Sending... <span class="spinner"></span>';
+
+        const formData = new FormData(form);
+
+        try {
+            const response = await fetch(form.action, {
+                method: "POST",
+                body: formData
+            });
+
+            const result = await response.json();
+
+            if (result.success) {
+                formMessage.innerHTML = `<div class="success-message">${result.message}</div>`;
+                form.reset();
+            } else {
+                formMessage.innerHTML = `<div class="error-message">${result.message}</div>`;
+            }
+
+        } catch (err) {
+            formMessage.innerHTML = `<div class="error-message">Something went wrong. Please try again later.</div>`;
+        } finally {
+            // Restore button after sending
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = 'Send Message';
+
+            // Auto fade message after 10 seconds
+            setTimeout(() => {
+                if (formMessage.firstChild) {
+                    formMessage.firstChild.style.transition = 'opacity 0.5s';
+                    formMessage.firstChild.style.opacity = '0';
+                    setTimeout(() => formMessage.innerHTML = '', 500);
+                }
+            }, 10000); // 10 seconds
+        }
+    });
+});
+
