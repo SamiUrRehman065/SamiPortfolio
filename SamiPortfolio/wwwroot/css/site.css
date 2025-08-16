@@ -366,7 +366,7 @@ html, body {
 
 
 .about-section {
-    padding: 5rem 0;
+    padding: 4rem 0 2.5rem 0;
     background-color: #0e0e0e;
     color: #e0e0e0;
     align-items: stretch;
@@ -468,11 +468,26 @@ html, body {
 .connect-icons a:hover {
     transform: scale(1.1);
 }
+@media (max-width: 768px) {
+    .about-wrapper {
+        flex-direction: column; /* This already stacks the divs */
+    }
+
+    .about-left {
+        /* Set order for "Core Skills" to appear second on mobile */
+        order: 2;
+    }
+
+    .about-right {
+        /* Set order for "About Content" to appear first on mobile */
+        order: 1;
+    }
+}
 
 
 
 .projects-section {
-    padding: 5rem 0;
+    padding: 3.5rem 0 2rem 0;
     background-color: #0e0e0e;
     color: #e0e0e0;
 }
@@ -480,7 +495,7 @@ html, body {
 .section-heading {
     font-size: 2.5rem;
     text-align: center;
-    margin-bottom: 2.5rem;
+    margin-bottom: 3rem;
     background: linear-gradient(to right, #6a11cb, #2575fc);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
