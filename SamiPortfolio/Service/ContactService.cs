@@ -12,9 +12,16 @@ namespace SamiPortfolio.Service
 
         public bool SendMessage(ContactMessage message, out string error)
         {
+
             error = string.Empty;
             try
             {
+                if (!string.IsNullOrWhiteSpace(message.Website))
+                {
+                    error = "Spam detected.";
+                    return false;
+                }
+
                 var client = new SmtpClient("smtp.gmail.com", 587)
                 {
                     Credentials = new NetworkCredential(_fromEmail, _password),
