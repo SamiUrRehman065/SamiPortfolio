@@ -17,14 +17,14 @@ namespace SamiPortfolio.Service
                     GitHubUrl = "https://github.com/SamiUrRehman065/ELibraryManagement",
                     TechStacks = new List<TechStack>
                     {
-                        new TechStack { Name = "ASP.NET Web Forms", LogoUrl = "/images/ASP.NET.webp" },
+                        new TechStack { Name = "ASP.NET Web Forms", LogoUrl = "/images/ASP.NET.png" },
                         new TechStack { Name = ".NET", LogoUrl = "/images/NET.webp" },
-                        new TechStack { Name = "C#", LogoUrl = "/images/CSharp.webp" },
-                        new TechStack { Name = "HTML", LogoUrl = "/images/HTML.webp" },
-                        new TechStack { Name = "CSS", LogoUrl = "/images/CSS.webp" },
-                        new TechStack { Name = "JavaScript", LogoUrl = "/images/JAVASCRIPT.webp" },
-                        new TechStack { Name = "SQL Server", LogoUrl = "/images/SQL.webp" },
-                        new TechStack { Name = "Bootstrap", LogoUrl = "/images/BOOTSTRAP.webp" },
+                        new TechStack { Name = "C#", LogoUrl = "/images/CSHARP.png" },
+                        new TechStack { Name = "HTML", LogoUrl = "/images/HTML.png" },
+                        new TechStack { Name = "CSS", LogoUrl = "/images/CSS.png" },
+                        new TechStack { Name = "JavaScript", LogoUrl = "/images/JAVASCRIPT.png" },
+                        new TechStack { Name = "SQL Server", LogoUrl = "/images/SQL.png" },
+                        new TechStack { Name = "Bootstrap", LogoUrl = "/images/BOOTSTRAP.png" },
                         new TechStack { Name = "FontAwesome", LogoUrl = "/images/FontAwesome.webp" },
                         new TechStack { Name = "Git + GitHub", LogoUrl = "/images/VersionControl.webp" }
                     }
@@ -39,15 +39,15 @@ namespace SamiPortfolio.Service
                     TechStacks = new List<TechStack>
                     {
                         new TechStack { Name = "Blazor WebAssembly", LogoUrl = "/images/BLAZOR.webp" },
-                        new TechStack { Name = "ASP.NET Core Minimal APIs", LogoUrl = "/images/ASP.NET.webp" },
+                        new TechStack { Name = "ASP.NET Core Minimal APIs", LogoUrl = "/images/ASP.NET.png" },
                         new TechStack { Name = ".NET 8", LogoUrl = "/images/NET.webp" },
-                        new TechStack { Name = "C#", LogoUrl = "/images/CSharp.webp" },
-                        new TechStack { Name = "HTML", LogoUrl = "/images/HTML.webp" },
-                        new TechStack { Name = "CSS", LogoUrl = "/images/CSS.webp" },
-                        new TechStack { Name = "JavaScript", LogoUrl = "/images/JAVASCRIPT.webp" },
-                        new TechStack { Name = "SQL Server", LogoUrl = "/images/SQL.webp" },
-                        new TechStack { Name = "Entity Framework Core", LogoUrl = "/images/EF CORE.webp" },
-                        new TechStack { Name = "Bootstrap", LogoUrl = "/images/BOOTSTRAP.webp" },
+                        new TechStack { Name = "C#", LogoUrl = "/images/CSHARP.png" },
+                        new TechStack { Name = "HTML", LogoUrl = "/images/HTML.png" },
+                        new TechStack { Name = "CSS", LogoUrl = "/images/CSS.png" },
+                        new TechStack { Name = "JavaScript", LogoUrl = "/images/JAVASCRIPT.png" },
+                        new TechStack { Name = "SQL Server", LogoUrl = "/images/SQL.png" },
+                        new TechStack { Name = "Entity Framework Core", LogoUrl = "/images/EFCORE.webp" },
+                        new TechStack { Name = "Bootstrap", LogoUrl = "/images/BOOTSTRAP.png" },
                         new TechStack { Name = "Git + GitHub", LogoUrl = "/images/VersionControl.webp" }
                     }
                 },
@@ -60,11 +60,11 @@ namespace SamiPortfolio.Service
                     GitHubUrl = "https://github.com/SamiUrRehman065/AllInOneManagement",
                     TechStacks = new List<TechStack>
                     {
-                        new TechStack { Name = "Windows Forms", LogoUrl = "/images/WinForms.webp" },
-                        new TechStack { Name = "C#", LogoUrl = "/images/CSharp.webp" },
+                        new TechStack { Name = "Windows Forms", LogoUrl = "/images/WindowsForm.png" },
+                        new TechStack { Name = "C#", LogoUrl = "/images/CSHARP.png" },
                         new TechStack { Name = ".NET", LogoUrl = "/images/NET.webp" },
                         new TechStack { Name = "Guna UI", LogoUrl = "/images/GunaUI.webp" },
-                        new TechStack { Name = "SQL Server", LogoUrl = "/images/SQL.webp" },
+                        new TechStack { Name = "SQL Server", LogoUrl = "/images/SQL.png" },
                         new TechStack { Name = "Git + GitHub", LogoUrl = "/images/VersionControl.webp" }
                     }
                 },
@@ -77,15 +77,15 @@ namespace SamiPortfolio.Service
                     GitHubUrl = "https://github.com/SamiUrRehman065/SafeVault",
                     TechStacks = new List<TechStack>
                     {
-                        new TechStack { Name = "ASP.NET Core 8.0", LogoUrl = "/images/ASP.NET.webp" },
-                        new TechStack { Name = "Entity Framework Core", LogoUrl = "/images/EF CORE.webp" },
-                        new TechStack { Name = "C#", LogoUrl = "/images/CSharp.webp" },
-                        new TechStack { Name = "HTML", LogoUrl = "/images/HTML.webp" },
-                        new TechStack { Name = "CSS", LogoUrl = "/images/CSS.webp" },
-                        new TechStack { Name = "SQL Server", LogoUrl = "/images/SQL.webp" },
-                        new TechStack { Name = "Bootstrap 5", LogoUrl = "/images/BOOTSTRAP.webp" },
+                        new TechStack { Name = "ASP.NET Core 8.0", LogoUrl = "/images/ASP.NET.png" },
+                        new TechStack { Name = "Entity Framework Core", LogoUrl = "/images/EFCORE.webp" },
+                        new TechStack { Name = "C#", LogoUrl = "/images/CSHARP.png" },
+                        new TechStack { Name = "HTML", LogoUrl = "/images/HTML.png" },
+                        new TechStack { Name = "CSS", LogoUrl = "/images/CSS.png" },
+                        new TechStack { Name = "SQL Server", LogoUrl = "/images/SQL.png" },
+                        new TechStack { Name = "Bootstrap 5", LogoUrl = "/images/BOOTSTRAP.png" },
                         new TechStack { Name = "Razor Pages", LogoUrl = "/images/RAZOR.webp" },
-                        new TechStack { Name = "Identity Framework", LogoUrl = "/images/Identity.webp" },
+                        new TechStack { Name = "Identity Framework", LogoUrl = "/images/Identity.png" },
                         new TechStack { Name = "Git + GitHub", LogoUrl = "/images/VersionControl.webp" }
                     }
                 },
@@ -98,14 +98,14 @@ namespace SamiPortfolio.Service
                     GitHubUrl = "https://github.com/SamiUrRehman065/UserManagementAPI",
                     TechStacks = new List<TechStack>
                     {
-                        new TechStack { Name = "ASP.NET Core 8", LogoUrl = "/images/ASP.NET.webp" },
-                        new TechStack { Name = "C#", LogoUrl = "/images/CSharp.webp" },
-                        new TechStack { Name = "HTML", LogoUrl = "/images/HTML.webp" },
-                        new TechStack { Name = "CSS", LogoUrl = "/images/CSS.webp" },
-                        new TechStack { Name = "JavaScript", LogoUrl = "/images/JAVASCRIPT.webp" },
-                        new TechStack { Name = "Swagger / OpenAPI", LogoUrl = "/images/Swagger.webp" },
-                        new TechStack { Name = "In-Memory Data", LogoUrl = "/images/Database.webp" },
-                        new TechStack { Name = "Bootstrap", LogoUrl = "/images/BOOTSTRAP.webp" },
+                        new TechStack { Name = "ASP.NET Core 8", LogoUrl = "/images/ASP.NET.png" },
+                        new TechStack { Name = "C#", LogoUrl = "/images/CSHARP.png" },
+                        new TechStack { Name = "HTML", LogoUrl = "/images/HTML.png" },
+                        new TechStack { Name = "CSS", LogoUrl = "/images/CSS.png" },
+                        new TechStack { Name = "JavaScript", LogoUrl = "/images/JAVASCRIPT.png" },
+                        new TechStack { Name = "Swagger / OpenAPI", LogoUrl = "/images/Swagger.png" },
+                        new TechStack { Name = "In-Memory Data", LogoUrl = "/images/Database.png" },
+                        new TechStack { Name = "Bootstrap", LogoUrl = "/images/BOOTSTRAP.png" },
                         new TechStack { Name = "Git + GitHub", LogoUrl = "/images/VersionControl.webp" }
                     }
                 },
@@ -118,13 +118,13 @@ namespace SamiPortfolio.Service
                     GitHubUrl = "https://github.com/SamiUrRehman065/EventEase",
                     TechStacks = new List<TechStack>
                     {
-                        new TechStack { Name = "ASP.NET Core 8", LogoUrl = "/images/ASP.NET.webp" },
+                        new TechStack { Name = "ASP.NET Core 8", LogoUrl = "/images/ASP.NET.png" },
                         new TechStack { Name = "Blazor", LogoUrl = "/images/BLAZOR.webp" },
-                        new TechStack { Name = "C#", LogoUrl = "/images/CSharp.webp" },
-                        new TechStack { Name = "Bootstrap 5", LogoUrl = "/images/BOOTSTRAP.webp" },
-                        new TechStack { Name = "HTML", LogoUrl = "/images/HTML.webp" },
-                        new TechStack { Name = "CSS", LogoUrl = "/images/CSS.webp" },
-                        new TechStack { Name = "JavaScript Interop", LogoUrl = "/images/JAVASCRIPT.webp" },
+                        new TechStack { Name = "C#", LogoUrl = "/images/CSHARP.png" },
+                        new TechStack { Name = "Bootstrap 5", LogoUrl = "/images/BOOTSTRAP.png" },
+                        new TechStack { Name = "HTML", LogoUrl = "/images/HTML.png" },
+                        new TechStack { Name = "CSS", LogoUrl = "/images/CSS.png" },
+                        new TechStack { Name = "JavaScript Interop", LogoUrl = "/images/JAVASCRIPT.png" },
                         new TechStack { Name = "Git + GitHub", LogoUrl = "/images/VersionControl.webp" }
                     }
                 },
@@ -137,11 +137,11 @@ namespace SamiPortfolio.Service
                     GitHubUrl = "https://github.com/SamiUrRehman065/PhoneBookManagementSystem",
                     TechStacks = new List<TechStack>
                     {
-                        new TechStack { Name = "Windows Forms", LogoUrl = "/images/WinForms.webp" },
-                        new TechStack { Name = "C#", LogoUrl = "/images/CSharp.webp" },
+                        new TechStack { Name = "Windows Forms", LogoUrl = "/images/WindowsForm.png" },
+                        new TechStack { Name = "C#", LogoUrl = "/images/CSHARP.png" },
                         new TechStack { Name = ".NET Framework", LogoUrl = "/images/NET.webp" },
-                        new TechStack { Name = "SQL Server", LogoUrl = "/images/SQL.webp" },
-                        new TechStack { Name = "Trie / Hash Table / Linked List", LogoUrl = "/images/DataStructures.webp" },
+                        new TechStack { Name = "SQL Server", LogoUrl = "/images/SQL.png" },
+                        new TechStack { Name = "Trie / Hash Table / Linked List", LogoUrl = "/images/DSA.png" },
                         new TechStack { Name = "Git + GitHub", LogoUrl = "/images/VersionControl.webp" }
                     }
                 },
@@ -155,11 +155,11 @@ namespace SamiPortfolio.Service
                     DemoUrl = "https://islamic-study.vercel.app",
                     TechStacks = new List<TechStack>
                     {
-                        new TechStack { Name = "HTML5", LogoUrl = "/images/HTML.webp" },
-                        new TechStack { Name = "CSS3", LogoUrl = "/images/CSS.webp" },
-                        new TechStack { Name = "JavaScript", LogoUrl = "/images/JAVASCRIPT.webp" },
-                        new TechStack { Name = "Bootstrap 4", LogoUrl = "/images/BOOTSTRAP.webp" },
-                        new TechStack { Name = "Vercel", LogoUrl = "/images/Vercel.webp" },
+                        new TechStack { Name = "HTML5", LogoUrl = "/images/HTML.png" },
+                        new TechStack { Name = "CSS3", LogoUrl = "/images/CSS.png" },
+                        new TechStack { Name = "JavaScript", LogoUrl = "/images/JAVASCRIPT.png" },
+                        new TechStack { Name = "Bootstrap 4", LogoUrl = "/images/BOOTSTRAP.png" },
+                        new TechStack { Name = "Vercel", LogoUrl = "/images/VERCEL.png" },
                         new TechStack { Name = "Git + GitHub", LogoUrl = "/images/VersionControl.webp" }
                     }
                 },
@@ -172,10 +172,10 @@ namespace SamiPortfolio.Service
                     GitHubUrl = "https://github.com/SamiUrRehman065/SupermartManagementSystem",
                     TechStacks = new List<TechStack>
                     {
-                        new TechStack { Name = "C++/CLI", LogoUrl = "/images/C++.webp" },
+                        new TechStack { Name = "C++/CLI", LogoUrl = "/images/CPlus.png" },
                         new TechStack { Name = ".NET Framework", LogoUrl = "/images/NET.webp" },
-                        new TechStack { Name = "Windows Forms", LogoUrl = "/images/WinForms.webp" },
-                        new TechStack { Name = "Text Files (.txt)", LogoUrl = "/images/File.webp" },
+                        new TechStack { Name = "Windows Forms", LogoUrl = "/images/WindowsForm.png" },
+                        new TechStack { Name = "Text Files (.txt)", LogoUrl = "/images/Files.png" },
                         new TechStack { Name = "Git + GitHub", LogoUrl = "/images/VersionControl.webp" }
                     }
                 },
@@ -188,10 +188,10 @@ namespace SamiPortfolio.Service
                     GitHubUrl = "https://github.com/SamiUrRehman065/ComputerProgrammingJourney",
                     TechStacks = new List<TechStack>
                     {
-                        new TechStack { Name = "C++", LogoUrl = "/images/C++.webp" },
-                        new TechStack { Name = "Console Applications", LogoUrl = "/images/Console.webp" },
-                        new TechStack { Name = "File I/O", LogoUrl = "/images/File.webp" },
-                        new TechStack { Name = "Data Structures", LogoUrl = "/images/DataStructures.webp" },
+                        new TechStack { Name = "C++", LogoUrl = "/images/CPlus.png" },
+                        new TechStack { Name = "Console Applications", LogoUrl = "/images/Console.png" },
+                        new TechStack { Name = "File I/O", LogoUrl = "/images/Files.png" },
+                        new TechStack { Name = "Data Structures", LogoUrl = "/images/DSA.png" },
                         new TechStack { Name = "Git + GitHub", LogoUrl = "/images/VersionControl.webp" }
                     }
                 }

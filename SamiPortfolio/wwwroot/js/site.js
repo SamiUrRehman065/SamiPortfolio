@@ -66,12 +66,12 @@ function setupTypingEffect(elementSelector, textArray, typingSpeed, deletingSpee
 
 document.addEventListener("DOMContentLoaded", () => {
     // Call the reusable function for the name
-    setupTypingEffect(".typed-text", ["Sami Ur Rehman "], 200, 100, 1500, 800);
+    setupTypingEffect(".typed-text", [" Sami Ur Rehman "], 200, 100, 1500, 800);
 
     // Call it for the tagline
     const taglineArray = [
-        " Computer Scientist | Architecting Scalable Software Solutions ",
-        " Full Stack .NET Developer | .NET Core , ASP.NET Core ",
+        " Computer Scientist | Architecting Scalable Solutions ",
+        "Full Stack .NET Developer | ( .NET, ASP.NET ) Core ",
     ];
     setupTypingEffect(".tagline-text", taglineArray, 160, 80, 2000, 1000);
 });
