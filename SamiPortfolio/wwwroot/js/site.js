@@ -9,23 +9,22 @@ document.addEventListener('DOMContentLoaded', function () {
     const navLinksContainer = document.querySelector('.navbar-links-container');
     const navLinks = document.querySelectorAll('.navbar-links a');
 
-    // Toggle menu on button click
     menuToggle.addEventListener('click', function () {
         navLinksContainer.classList.toggle('active');
-        // You can also add a class to the toggle button itself to animate the icon
-        menuToggle.classList.toggle('open');
+        menuToggle.classList.toggle('open'); // hamburger → ❌
     });
 
-    // Close the menu when a link is clicked
     navLinks.forEach(link => {
         link.addEventListener('click', function () {
-            if (navLinksContainer.classList.contains('active')) {
-                navLinksContainer.classList.remove('active');
-                menuToggle.classList.remove('open');
-            }
+            navLinksContainer.classList.remove('active');
+            menuToggle.classList.remove('open');
         });
     });
 });
+
+
+
+
 // Reusable function for the typing effect
 function setupTypingEffect(elementSelector, textArray, typingSpeed, deletingSpeed, delayAfterTyped, delayAfterDeleted) {
     const textElement = document.querySelector(elementSelector);
