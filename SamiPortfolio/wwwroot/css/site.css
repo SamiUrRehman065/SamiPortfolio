@@ -94,8 +94,9 @@ html, body {
 
     .navbar-links {
         flex-direction: column;
-        gap: 1.5rem;
+        gap: 2.5rem;
         text-align: center;
+        font-size:2rem;
     }
 
         .navbar-links li {
