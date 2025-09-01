@@ -84,7 +84,7 @@ namespace SamiPortfolio.Service
                                     </ul>
 
                                     <p>⏳ I usually respond quickly, but if your request is urgent, feel free to connect with me directly on 
-                                        <a href='https://www.linkedin.com/in/samiurrehman065' target='_blank' style='color:#0077b5; text-decoration:none;'>LinkedIn</a>.
+                                        <a href='www.linkedin.com/in/samiurrehman065' target='_blank' style='color:#0077b5; text-decoration:none;'>LinkedIn</a>.
                                     </p>
 
                                     <p>Best regards,<br/>
