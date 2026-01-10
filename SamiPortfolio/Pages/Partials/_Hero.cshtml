@@ -1,19 +1,59 @@
-<section class="hero" id="hero">
-    <div class="hero-left">
-        <h1 class="hero-name">
-            <span class="typed-text"></span><span class="cursor">|</span>
-        </h1>
-
-        <p class="hero-tagline">
-            <span class="tagline-text"></span><span class="tagline-cursor">|</span>
-        </p>
-
-        <div class="hero-buttons">
-            <a href="#projects" class="btn primary-btn">View Projects</a>
-            <a href="~/files/SamiUrRehman Cv.pdf" class="btn secondary-btn" download>Download Resume</a>
+<section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="hero-container">
+        <div class="hero-right">
+            <div class="hero-image-wrapper">
+                <img src="~/images/Sami.png" alt="Sami Ur Rehman - Full Stack .NET Developer" class="hero-image" loading="eager" />
+                <div class="hero-image-badge" aria-hidden="true">
+                    <i class="fas fa-code"></i>
+                </div>
+            </div>
         </div>
-    </div>
-    <div class="hero-right">
-        <img src="~/images/Sami.png" alt="Sami Ur Rehman" class="hero-image" />
+
+        <div class="hero-left">
+            <div class="hero-badge" aria-hidden="true">
+                <span class="badge-dot"></span>
+                <span>Available for opportunities</span>
+            </div>
+
+            <h1 class="hero-name" id="hero-title">
+                <span class="typed-text"></span><span class="cursor" aria-hidden="true">|</span>
+            </h1>
+
+            <p class="hero-tagline">
+                <span class="tagline-text"></span><span class="tagline-cursor" aria-hidden="true">|</span>
+            </p>
+
+            <p class="hero-description">
+                Building scalable applications with modern .NET technologies.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    <i class="fas fa-rocket" aria-hidden="true"></i>
+                    <span>View Projects</span>
+                </a>
+                <a href="~/files/SamiUrRehman Cv.pdf" class="btn secondary-btn" download>
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    <span>Download CV</span>
+                </a>
+            </div>
+
+            <div class="hero-stats" aria-label="Quick statistics">
+                <div class="stat-item">
+                    <span class="stat-number">1+</span>
+                    <span class="stat-label">Years</span>
+                </div>
+                <div class="stat-divider" aria-hidden="true"></div>
+                <div class="stat-item">
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-divider" aria-hidden="true"></div>
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Tech Stack</span>
+                </div>
+            </div>
+        </div>
     </div>
 </section>

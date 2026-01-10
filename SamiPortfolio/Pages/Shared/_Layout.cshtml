@@ -3,9 +3,23 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - Sami Ur Rehman </title>
+    <meta name="description" content="Sami Ur Rehman - Full Stack .NET Developer Portfolio. Specializing in ASP.NET, Blazor, SQL Server, and scalable web applications." />
+    <meta name="theme-color" content="#0a0a0f" />
+    <meta name="author" content="Sami Ur Rehman" />
+    <title>@ViewData["Title"] - Sami Ur Rehman</title>
+    
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    
+    <!-- Google Fonts - Inter & JetBrains Mono -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    
     <!-- Font Awesome CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/SamiPortfolio.styles.css" asp-append-version="true" />
@@ -13,68 +27,171 @@
 </head>
 <body>
     <header class="sticky-header">
-        <nav class="custom-navbar">
-            <a href="#hero" class="navbar-item logo" data-name="Sami Ur Rehman">SR</a>
-            <button class="menu-toggle" aria-label="Toggle navigation menu">
+        <nav class="custom-navbar" role="navigation" aria-label="Main navigation">
+            <a href="#hero" class="navbar-item logo" data-name="Sami Ur Rehman" aria-label="Go to top">SR</a>
+            <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
             </button>
             <div class="navbar-links-container">
                 <ul class="navbar-links">
-                    <li class="navbar-item"><a href="#about">About</a></li>
-                    <li class="navbar-item"><a href="#projects">Projects</a></li>
-                    <li class="navbar-item"><a href="#Services">Services</a></li>
-                    <li class="navbar-item"><a href="#contact">Contact</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#Services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
-            <button class="navbar-item resume-btn" data-bs-toggle="modal" data-bs-target="#resumeModal">Resume</button>
+            <button class="resume-btn" data-bs-toggle="modal" data-bs-target="#resumeModal" aria-label="View Resume">
+                <i class="fas fa-file-alt" aria-hidden="true"></i>
+                <span>Resume</span>
+            </button>
         </nav>
     </header>
-    <div>
-        <main role="main">
-            @RenderBody()
-        </main>
-    </div>
-    <div class="footer-top-separator"></div>
-    <footer class="footer-section">
-        <div class="footer-container">
-            <!-- Left Section -->
-            <div class="footer-left">
-                <div class="footer-quotes">
-                    <p class="quote">"Code is the poetry of logic, turning ideas into reality."</p>
-                    <p class="quote">"In every algorithm lies a story waiting to unfold."</p>
-                    <p class="quote">"Innovation whispers softly through lines of elegant code."</p>
-                    <p class="quote">"Building systems, shaping thoughts, one keystroke at a time."</p>
-                    <p class="quote">"Software is the bridge between imagination and execution."</p>
-                </div>
-                <div class="footer-tech">
-                    <span>.NET</span> • <span>Full Stack</span> • <span>C#</span> • <span>SQL</span>
-                </div>
-            </div>
 
-            <!-- Right Section -->
-            <div class="footer-right">
-                <h3>Connect with Me</h3>
-                <div class="footer-social-links">
-                    <a href="https://github.com/SamiUrRehman065" target="_blank" title="GitHub"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://www.linkedin.com/in/samiurrehman065/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                    <a href="https://x.com/SamiUrRehman065" target="_blank" title="X"><i class="fab fa-x-twitter"></i> X</a>
-                    <a href="mailto:samiurrehman065@gmail.com" title="Email"><i class="fas fa-envelope"></i> Email</a>
-                    <a href="@Url.Page("/Privacy")" title="Privacy Policy"><i class="fas fa-file-alt"></i> Privacy Policy</a>
+    <main role="main" id="main-content">
+        @RenderBody()
+    </main>
+
+    <!-- Footer Section - Restructured -->
+    <div class="footer-top-separator" aria-hidden="true"></div>
+    <footer class="footer-section" role="contentinfo">
+        <div class="footer-container">
+            <!-- Footer Grid -->
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo">
+                        <span class="logo-text">SR</span>
+                        <span class="logo-full">Sami Ur Rehman</span>
+                    </a>
+                    <p class="footer-tagline">
+                        Full Stack .NET Developer crafting robust, scalable applications with modern technologies.
+                    </p>
+                    <div class="footer-tech-stack">
+                        <span class="tech-pill">.NET</span>
+                        <span class="tech-pill">C#</span>
+                        <span class="tech-pill">SQL</span>
+                        <span class="tech-pill">Blazor</span>
+                        <span class="tech-pill">ASP.NET</span>
+                    </div>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="footer-links-column">
+                    <h4 class="footer-column-title">
+                        <i class="fas fa-link"></i>
+                        Quick Links
+                    </h4>
+                    <nav class="footer-nav" aria-label="Footer navigation">
+                        <a href="#about">
+                            <i class="fas fa-chevron-right"></i>
+                            About Me
+                        </a>
+                        <a href="#projects">
+                            <i class="fas fa-chevron-right"></i>
+                            Projects
+                        </a>
+                        <a href="#Services">
+                            <i class="fas fa-chevron-right"></i>
+                            Services
+                        </a>
+                        <a href="#contact">
+                            <i class="fas fa-chevron-right"></i>
+                            Contact
+                        </a>
+                        <a href="@Url.Page("/Privacy")">
+                            <i class="fas fa-chevron-right"></i>
+                            Privacy Policy
+                        </a>
+                    </nav>
+                </div>
+
+                <!-- Connect Column -->
+                <div class="footer-connect-column">
+                    <h4 class="footer-column-title">
+                        <i class="fas fa-share-alt"></i>
+                        Connect
+                    </h4>
+                    <div class="footer-social-grid">
+                        <a href="https://github.com/SamiUrRehman065" target="_blank" rel="noopener noreferrer" class="footer-social-link github" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/samiurrehman065/" target="_blank" rel="noopener noreferrer" class="footer-social-link linkedin" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://x.com/SamiUrRehman065" target="_blank" rel="noopener noreferrer" class="footer-social-link twitter" title="X (Twitter)">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <a href="mailto:samiurrehman065@gmail.com" class="footer-social-link email" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    <div class="footer-cta">
+                        <p>Have a project in mind?</p>
+                        <a href="#contact" class="btn primary-btn footer-cta-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quotes Column -->
+                <div class="footer-quotes-column">
+                    <h4 class="footer-column-title">
+                        <i class="fas fa-quote-left"></i>
+                        Philosophy
+                    </h4>
+                    <div class="footer-quotes-carousel">
+                        <blockquote class="footer-quote active">
+                            <p>"Code is the poetry of logic, turning ideas into reality."</p>
+                        </blockquote>
+                        <blockquote class="footer-quote">
+                            <p>"In every algorithm lies a story waiting to unfold."</p>
+                        </blockquote>
+                        <blockquote class="footer-quote">
+                            <p>"Building systems, shaping thoughts, one keystroke at a time."</p>
+                        </blockquote>
+                        <blockquote class="footer-quote">
+                            <p>"Software is the bridge between imagination and execution."</p>
+                        </blockquote>
+                    </div>
+                    <div class="quote-indicators">
+                        <span class="quote-dot active"></span>
+                        <span class="quote-dot"></span>
+                        <span class="quote-dot"></span>
+                        <span class="quote-dot"></span>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <!-- Divider Line -->
-        <div class="footer-divider-wrapper">
+        <!-- Footer Divider -->
+        <div class="footer-divider-wrapper" aria-hidden="true">
             <div class="footer-divider"></div>
         </div>
 
-        <!-- Bottom Section -->
+        <!-- Footer Bottom -->
         <div class="footer-bottom">
-            <p>© 2025 Sami Ur Rehman. All Rights Reserved.</p>
-            <a href="#hero" class="back-to-top" title="Back to top">↑</a>
+            <div class="footer-bottom-content">
+                <p class="footer-copyright">
+                    <span>&copy; @DateTime.Now.Year</span>
+                    <span class="footer-name">Sami Ur Rehman</span>
+                    <span class="footer-separator">•</span>
+                    <span>All Rights Reserved</span>
+                </p>
+                <p class="footer-made-with">
+                    Made with
+                    <i class="fas fa-heart"></i>
+                    using
+                    <span class="highlight">.NET 8</span>
+                    &
+                    <span class="highlight">Razor Pages</span>
+                </p>
+            </div>
+            <a href="#hero" class="back-to-top" title="Back to top" aria-label="Scroll back to top">
+                <i class="fas fa-arrow-up"></i>
+            </a>
         </div>
     </footer>
 

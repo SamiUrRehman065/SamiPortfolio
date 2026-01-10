@@ -1,40 +1,106 @@
 @model List<SamiPortfolio.Models.Project>
 
 <section class="projects-section" id="projects">
-    <h2 class="section-heading">Projects</h2>
-
-    <div class="carousel-wrapper">
-        <button class="carousel-btn prev">&lt;</button>
-        <div class="carousel-track-wrapper">
-            <div class="carousel-track">
-                @foreach (var project in Model)
-                {
-                    <div class="project-card">
-                        <img src="@project.ImageUrl" alt="@project.Name" class="project-image" asp-append-version="true" />
-                        <h3 class="project-title">@project.Name</h3>
-                        <p class="project-description">@project.Description</p>
-
-                        <div class="tech-stack">
-                            @foreach (var tech in project.TechStacks)
-                            {
-                                <span class="tech-badge">
-                                    <img src="@tech.LogoUrl" alt="@tech.Name" class="tech-logo" />
-                                    @tech.Name
-                                </span>
-                            }
-                        </div>
-
-                        <div class="project-links">
-                            <a href="@project.GitHubUrl" target="_blank" class="btn secondary-btn"><i class="fab fa-github"></i>GitHub</a>
-                            @if (!string.IsNullOrEmpty(project.DemoUrl))
-                            {
-                                <a href="@project.DemoUrl" target="_blank">Live Demo</a>
-                            }
-                        </div>
-                    </div>
-                }
-            </div>
+    <div class="projects-container">
+        <!-- Section Header -->
+        <div class="section-header">
+            <span class="section-badge">
+                <i class="fas fa-code"></i>
+                Portfolio
+            </span>
+            <h2 class="section-headline">
+                Featured
+                <span class="gradient-text">Projects</span>
+            </h2>
+            <p class="section-subtext">
+                A showcase of my work in .NET development, system design, and full-stack applications
+            </p>
         </div>
-        <button class="carousel-btn next">&gt;</button>
+
+        <!-- Projects Carousel -->
+        <div class="carousel-wrapper">
+            <div class="carousel-track-wrapper">
+                <div class="carousel-track">
+                    @foreach (var project in Model)
+                    {
+                        <article class="project-card">
+                            <!-- Project Image with Overlay -->
+                            <div class="project-image-wrapper">
+                                <img src="@project.ImageUrl" alt="@project.Name" class="project-img" loading="lazy" />
+                                <div class="project-overlay">
+                                    <div class="overlay-actions">
+                                        <a href="@project.GitHubUrl" target="_blank" rel="noopener noreferrer" class="overlay-btn" title="View Source Code">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                        @if (!string.IsNullOrEmpty(project.DemoUrl))
+                                        {
+                                            <a href="@project.DemoUrl" target="_blank" rel="noopener noreferrer" class="overlay-btn" title="Live Demo">
+                                                <i class="fas fa-external-link-alt"></i>
+                                            </a>
+                                        }
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Project Content -->
+                            <div class="project-card-content">
+                                <h3 class="project-card-title">@project.Name</h3>
+                                <p class="project-card-desc">@project.Description</p>
+
+                                <!-- Tech Stack -->
+                                <div class="project-tech-stack">
+                                    @foreach (var tech in project.TechStacks.Take(6))
+                                    {
+                                        <span class="tech-tag">
+                                            @if (!string.IsNullOrEmpty(tech.LogoUrl))
+                                            {
+                                                <img src="@tech.LogoUrl" alt="@tech.Name" class="tech-tag-logo" />
+                                            }
+                                            @tech.Name
+                                        </span>
+                                    }
+                                    @if (project.TechStacks.Count > 6)
+                                    {
+                                        <span class="tech-tag tech-tag-more">+@(project.TechStacks.Count - 6)</span>
+                                    }
+                                </div>
+
+                                <!-- Project Actions -->
+                                <div class="project-card-actions">
+                                    <a href="@project.GitHubUrl" target="_blank" rel="noopener noreferrer" class="btn secondary-btn">
+                                        <i class="fab fa-github"></i>
+                                        <span>Code</span>
+                                    </a>
+                                    @if (!string.IsNullOrEmpty(project.DemoUrl))
+                                    {
+                                        <a href="@project.DemoUrl" target="_blank" rel="noopener noreferrer" class="btn primary-btn">
+                                            <i class="fas fa-rocket"></i>
+                                            <span>Demo</span>
+                                        </a>
+                                    }
+                                </div>
+                            </div>
+                        </article>
+                    }
+                </div>
+            </div>
+
+            <!-- Carousel Navigation -->
+            <button class="carousel-btn prev" aria-label="Previous project">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-btn next" aria-label="Next project">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- View All Projects CTA -->
+        <div class="projects-cta">
+            <p class="cta-text">Want to see more of my work?</p>
+            <a href="https://github.com/SamiUrRehman065?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn secondary-btn">
+                <i class="fab fa-github"></i>
+                <span>View All on GitHub</span>
+            </a>
+        </div>
     </div>
 </section>
