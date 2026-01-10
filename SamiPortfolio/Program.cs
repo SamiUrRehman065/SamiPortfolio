@@ -1,13 +1,17 @@
-using SamiPortfolio.Service;
+using SamiPortfolio.Configuration;
+using SamiPortfolio.Services;
+using SamiPortfolio.Services.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+// Configuration
+builder.Services.Configure<EmailSettings>(
+    builder.Configuration.GetSection(EmailSettings.SectionName));
+
+// Services
 builder.Services.AddRazorPages();
-builder.Services.AddSingleton<ProjectService>();
-builder.Services.AddSingleton<IContactService, ContactService>();
-
-
+builder.Services.AddSingleton<IProjectService, ProjectService>();
+builder.Services.AddScoped<IContactService, ContactService>();
 
 var app = builder.Build();
 
@@ -15,17 +19,13 @@ var app = builder.Build();
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Error");
-    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();
 }
 
 app.UseHttpsRedirection();
 app.UseStaticFiles();
-
 app.UseRouting();
-
 app.UseAuthorization();
-
 app.MapRazorPages();
 
 app.Run();

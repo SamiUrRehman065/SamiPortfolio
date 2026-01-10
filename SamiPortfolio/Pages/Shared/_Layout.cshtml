@@ -5,13 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"] - Sami Ur Rehman </title>
     <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/SamiPortfolio.styles.css" asp-append-version="true" />
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-
-
 </head>
 <body>
     <header class="sticky-header">
@@ -23,26 +21,23 @@
                 <span class="bar"></span>
             </button>
             <div class="navbar-links-container">
-            <ul class="navbar-links">
-                <li class="navbar-item"><a href="#about">About</a></li>
-                <li class="navbar-item"><a href="#projects">Projects</a></li>
-                 <li class="navbar-item"><a href="#Services">Services</a></li> 
-                <li class="navbar-item"><a href="#contact">Contact</a></li>
-            </ul>
+                <ul class="navbar-links">
+                    <li class="navbar-item"><a href="#about">About</a></li>
+                    <li class="navbar-item"><a href="#projects">Projects</a></li>
+                    <li class="navbar-item"><a href="#Services">Services</a></li>
+                    <li class="navbar-item"><a href="#contact">Contact</a></li>
+                </ul>
             </div>
             <button class="navbar-item resume-btn" data-bs-toggle="modal" data-bs-target="#resumeModal">Resume</button>
         </nav>
     </header>
-    <div >
-        <main role="main" >
+    <div>
+        <main role="main">
             @RenderBody()
         </main>
     </div>
     <div class="footer-top-separator"></div>
     <footer class="footer-section">
-        <!-- Top separation line -->
-        
-
         <div class="footer-container">
             <!-- Left Section -->
             <div class="footer-left">
@@ -54,7 +49,7 @@
                     <p class="quote">"Software is the bridge between imagination and execution."</p>
                 </div>
                 <div class="footer-tech">
-                    <span>.NET</span> • <span>Full Stack</span> • <span>C#</span>  • <span>SQL</span> 
+                    <span>.NET</span> • <span>Full Stack</span> • <span>C#</span> • <span>SQL</span>
                 </div>
             </div>
 
@@ -79,22 +74,15 @@
         <!-- Bottom Section -->
         <div class="footer-bottom">
             <p>© 2025 Sami Ur Rehman. All Rights Reserved.</p>
-            @* <button class="back-to-top" title="Back to top">↑</button> *@
             <a href="#hero" class="back-to-top" title="Back to top">↑</a>
         </div>
     </footer>
-
-
-
-
-
 
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
 
     @await RenderSectionAsync("Scripts", required: false)
-    @await Html.PartialAsync("UI/_ResumeModal")
-
+    @await Html.PartialAsync("Partials/_ResumeModal")
 </body>
 </html>

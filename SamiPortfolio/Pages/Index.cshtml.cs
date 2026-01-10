@@ -1,58 +1,57 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.Extensions.Logging;
 using SamiPortfolio.Models;
-using SamiPortfolio.Service;
-using System.Collections.Generic;
+using SamiPortfolio.Services.Interfaces;
 
-namespace SamiPortfolio.Pages
+namespace SamiPortfolio.Pages;
+
+public class IndexModel : PageModel
 {
-    public class IndexModel : PageModel
+    private readonly ILogger<IndexModel> _logger;
+    private readonly IProjectService _projectService;
+    private readonly IContactService _contactService;
+
+    public List<Project> Projects { get; set; } = [];
+
+    [BindProperty]
+    public ContactMessage Contact { get; set; } = default!;
+
+    public IndexModel(
+        ILogger<IndexModel> logger,
+        IProjectService projectService,
+        IContactService contactService)
     {
-        private readonly ILogger<IndexModel> _logger;
-        private readonly ProjectService _projectService;
-        private readonly IContactService _contactService;
+        _logger = logger;
+        _projectService = projectService;
+        _contactService = contactService;
+    }
 
-        public List<Project> Projects { get; set; }
-        [BindProperty] public ContactMessage Contact { get; set; }
-        public string SuccessMessage { get; set; }
-        public string ErrorMessage { get; set; }
+    public async Task OnGetAsync()
+    {
+        Projects = await _projectService.GetProjectsAsync();
+    }
 
-        public IndexModel(ILogger<IndexModel> logger, ProjectService projectService, IContactService contactService)
+    public async Task<JsonResult> OnPostContactAsync()
+    {
+        var message = new ContactMessage
         {
-            _logger = logger;
-            _projectService = projectService;
-            _contactService = contactService;
+            Name = Request.Form["Name"].ToString(),
+            Email = Request.Form["Email"].ToString(),
+            Subject = Request.Form["Subject"].ToString(),
+            Message = Request.Form["Message"].ToString(),
+            Website = Request.Form["Website"].ToString()
+        };
+
+        if (string.IsNullOrWhiteSpace(message.Name) ||
+            string.IsNullOrWhiteSpace(message.Email) ||
+            string.IsNullOrWhiteSpace(message.Subject) ||
+            string.IsNullOrWhiteSpace(message.Message))
+        {
+            return new JsonResult(new { success = false, message = "All fields are required!" });
         }
 
-        public void OnGet()
-        {
-            Projects = _projectService.GetProjects();
-        }
-        public JsonResult OnPostContact()
-        {
-            var message = new ContactMessage
-            {
-                Name = Request.Form["Name"],
-                Email = Request.Form["Email"],
-                Subject = Request.Form["Subject"],
-                Message = Request.Form["Message"]
-            };
+        var (success, responseMessage) = await _contactService.SendMessageAsync(message);
 
-            if (string.IsNullOrWhiteSpace(message.Name) ||
-                string.IsNullOrWhiteSpace(message.Email) ||
-                string.IsNullOrWhiteSpace(message.Subject) ||
-                string.IsNullOrWhiteSpace(message.Message))
-            {
-                return new JsonResult(new { success = false, message = "All fields are required!" });
-            }
-
-            string error;
-            bool success = _contactService.SendMessage(message, out error);
-
-            return new JsonResult(new { success, message = success ? "Message sent successfully!" : error });
-        }
-
-
+        return new JsonResult(new { success, message = responseMessage });
     }
 }

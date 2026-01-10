@@ -1,8 +1,12 @@
-﻿namespace SamiPortfolio.Models
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace SamiPortfolio.Models;
+
+public class TechStack
 {
-    public class TechStack
-    {
-        public string Name { get; set; }
-        public string LogoUrl { get; set; }
-    }
+    [Required]
+    public required string Name { get; set; }
+
+    [Required]
+    public required string LogoUrl { get; set; }
 }

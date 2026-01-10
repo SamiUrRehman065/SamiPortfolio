@@ -1,0 +1,168 @@
+[
+  {
+    "name": "ELibraryManagement System",
+    "description": "A full-stack ASP.NET Web Forms application for managing digital library operations, featuring role-based access, book inventory, member management, publisher records, session control, and a SQL Server backend with responsive Bootstrap UI.",
+    "imageUrl": "/images/libraryManagement.png",
+    "gitHubUrl": "https://github.com/SamiUrRehman065/ELibraryManagement",
+    "demoUrl": null,
+    "techStacks": [
+      { "name": "ASP.NET Web Forms", "logoUrl": "/images/ASP.NET.png" },
+      { "name": ".NET", "logoUrl": "/images/NET.webp" },
+      { "name": "C#", "logoUrl": "/images/CSHARP.png" },
+      { "name": "HTML", "logoUrl": "/images/HTML.png" },
+      { "name": "CSS", "logoUrl": "/images/CSS.png" },
+      { "name": "JavaScript", "logoUrl": "/images/JAVASCRIPT.png" },
+      { "name": "SQL Server", "logoUrl": "/images/SQL.png" },
+      { "name": "Bootstrap", "logoUrl": "/images/BOOTSTRAP.png" },
+      { "name": "FontAwesome", "logoUrl": "/images/FontAwesome.webp" },
+      { "name": "Git + GitHub", "logoUrl": "/images/VersionControl.webp" }
+    ]
+  },
+  {
+    "name": "InventoryHub",
+    "description": "A modular inventory management system built with Blazor WebAssembly, EF Core, and ASP.NET Core Minimal APIs featuring clean separation of concerns, DTO-driven communication, reusable Blazor components, EF Core migrations, and a SQL Server backend with Bootstrap-styled UI.",
+    "imageUrl": "/images/InventoryHub.jpeg",
+    "gitHubUrl": "https://github.com/SamiUrRehman065/InventoryHub",
+    "demoUrl": null,
+    "techStacks": [
+      { "name": "Blazor WebAssembly", "logoUrl": "/images/BLAZOR.webp" },
+      { "name": "ASP.NET Core Minimal APIs", "logoUrl": "/images/ASP.NET.png" },
+      { "name": ".NET 8", "logoUrl": "/images/NET.webp" },
+      { "name": "C#", "logoUrl": "/images/CSHARP.png" },
+      { "name": "HTML", "logoUrl": "/images/HTML.png" },
+      { "name": "CSS", "logoUrl": "/images/CSS.png" },
+      { "name": "JavaScript", "logoUrl": "/images/JAVASCRIPT.png" },
+      { "name": "SQL Server", "logoUrl": "/images/SQL.png" },
+      { "name": "Entity Framework Core", "logoUrl": "/images/EFCORE.webp" },
+      { "name": "Bootstrap", "logoUrl": "/images/BOOTSTRAP.png" },
+      { "name": "Git + GitHub", "logoUrl": "/images/VersionControl.webp" }
+    ]
+  },
+  {
+    "name": "AllInOne Management System",
+    "description": "A modular, offline-first Windows Forms application built in C# with SQL Server backend, designed for small-to-medium businesses to manage orders, customers, ledgers, raw materials, production, cash flow, and summary reports all in one place. Features robust deployment, secure login, and real-world usability across all modules.",
+    "imageUrl": "/images/AllInOneManagement.png",
+    "gitHubUrl": "https://github.com/SamiUrRehman065/AllInOneManagement",
+    "demoUrl": null,
+    "techStacks": [
+      { "name": "Windows Forms", "logoUrl": "/images/WindowsForm.png" },
+      { "name": "C#", "logoUrl": "/images/CSHARP.png" },
+      { "name": ".NET", "logoUrl": "/images/NET.webp" },
+      { "name": "Guna UI", "logoUrl": "/images/GunaUI.webp" },
+      { "name": "SQL Server", "logoUrl": "/images/SQL.png" },
+      { "name": "Git + GitHub", "logoUrl": "/images/VersionControl.webp" }
+    ]
+  },
+  {
+    "name": "SafeVault — Secure User Management System",
+    "description": "A secure, modular ASP.NET Core web application for managing users, roles, and profiles with role-based access control, session-aware authentication, and admin-level activation/deactivation. Built with Identity Framework, EF Core, and Bootstrap, it provides robust security measures, real-time validation, and responsive UI for professional-grade user administration.",
+    "imageUrl": "/images/SafeVault.jpeg",
+    "gitHubUrl": "https://github.com/SamiUrRehman065/SafeVault",
+    "demoUrl": null,
+    "techStacks": [
+      { "name": "ASP.NET Core 8.0", "logoUrl": "/images/ASP.NET.png" },
+      { "name": "Entity Framework Core", "logoUrl": "/images/EFCORE.webp" },
+      { "name": "C#", "logoUrl": "/images/CSHARP.png" },
+      { "name": "HTML", "logoUrl": "/images/HTML.png" },
+      { "name": "CSS", "logoUrl": "/images/CSS.png" },
+      { "name": "SQL Server", "logoUrl": "/images/SQL.png" },
+      { "name": "Bootstrap 5", "logoUrl": "/images/BOOTSTRAP.png" },
+      { "name": "Razor Pages", "logoUrl": "/images/RAZOR.webp" },
+      { "name": "Identity Framework", "logoUrl": "/images/Identity.png" },
+      { "name": "Git + GitHub", "logoUrl": "/images/VersionControl.webp" }
+    ]
+  },
+  {
+    "name": "UserManagementAPI",
+    "description": "A clean, scalable ASP.NET Core Web API featuring full CRUD functionality, Swagger UI for interactive testing, in-memory data simulation, and dependency injection for maintainable, modular architecture.",
+    "imageUrl": "/images/UserManagementAPI.jpeg",
+    "gitHubUrl": "https://github.com/SamiUrRehman065/UserManagementAPI",
+    "demoUrl": null,
+    "techStacks": [
+      { "name": "ASP.NET Core 8", "logoUrl": "/images/ASP.NET.png" },
+      { "name": "C#", "logoUrl": "/images/CSHARP.png" },
+      { "name": "HTML", "logoUrl": "/images/HTML.png" },
+      { "name": "CSS", "logoUrl": "/images/CSS.png" },
+      { "name": "JavaScript", "logoUrl": "/images/JAVASCRIPT.png" },
+      { "name": "Swagger / OpenAPI", "logoUrl": "/images/Swagger.png" },
+      { "name": "In-Memory Data", "logoUrl": "/images/Database.png" },
+      { "name": "Bootstrap", "logoUrl": "/images/BOOTSTRAP.png" },
+      { "name": "Git + GitHub", "logoUrl": "/images/VersionControl.webp" }
+    ]
+  },
+  {
+    "name": "EventEase — Blazor Event Management App",
+    "description": "A sleek, scalable Blazor (.NET 8) web application for event organizers and attendees, offering smooth browsing, registration, smart validation, and fully responsive design with production-ready polish.",
+    "imageUrl": "/images/EventEase.jpeg",
+    "gitHubUrl": "https://github.com/SamiUrRehman065/EventEase",
+    "demoUrl": null,
+    "techStacks": [
+      { "name": "ASP.NET Core 8", "logoUrl": "/images/ASP.NET.png" },
+      { "name": "Blazor", "logoUrl": "/images/BLAZOR.webp" },
+      { "name": "C#", "logoUrl": "/images/CSHARP.png" },
+      { "name": "Bootstrap 5", "logoUrl": "/images/BOOTSTRAP.png" },
+      { "name": "HTML", "logoUrl": "/images/HTML.png" },
+      { "name": "CSS", "logoUrl": "/images/CSS.png" },
+      { "name": "JavaScript Interop", "logoUrl": "/images/JAVASCRIPT.png" },
+      { "name": "Git + GitHub", "logoUrl": "/images/VersionControl.webp" }
+    ]
+  },
+  {
+    "name": "Phone Book Management System",
+    "description": "A modular, data-structure-driven desktop application in C# using Windows Forms and SQL Server. Implements Trie, Hash Table, and Linked List for efficient contact management, with modular UI, category-based filtering, and SQL-backed persistence.",
+    "imageUrl": "/images/PhoneBookManagement.png",
+    "gitHubUrl": "https://github.com/SamiUrRehman065/PhoneBookManagementSystem",
+    "demoUrl": null,
+    "techStacks": [
+      { "name": "Windows Forms", "logoUrl": "/images/WindowsForm.png" },
+      { "name": "C#", "logoUrl": "/images/CSHARP.png" },
+      { "name": ".NET Framework", "logoUrl": "/images/NET.webp" },
+      { "name": "SQL Server", "logoUrl": "/images/SQL.png" },
+      { "name": "Trie / Hash Table / Linked List", "logoUrl": "/images/DSA.png" },
+      { "name": "Git + GitHub", "logoUrl": "/images/VersionControl.webp" }
+    ]
+  },
+  {
+    "name": "Islam World First Semester Web Project",
+    "description": "A multi-page educational website introducing the foundational pillars and teachings of Islam. Built with semantic HTML, modular CSS, basic JavaScript, and Bootstrap 4.3.1. Deployed live on Vercel for public access.",
+    "imageUrl": "/images/IslamWorld.jpeg",
+    "gitHubUrl": "https://github.com/SamiUrRehman065/Islamic-Study",
+    "demoUrl": "https://islamic-study.vercel.app",
+    "techStacks": [
+      { "name": "HTML5", "logoUrl": "/images/HTML.png" },
+      { "name": "CSS3", "logoUrl": "/images/CSS.png" },
+      { "name": "JavaScript", "logoUrl": "/images/JAVASCRIPT.png" },
+      { "name": "Bootstrap 4", "logoUrl": "/images/BOOTSTRAP.png" },
+      { "name": "Vercel", "logoUrl": "/images/VERCEL.png" },
+      { "name": "Git + GitHub", "logoUrl": "/images/VersionControl.webp" }
+    ]
+  },
+  {
+    "name": "Supermart Management System",
+    "description": "A modular, desktop-based retail management system built with C++/CLI and .NET Framework. Supports customer registration, product browsing, cart management, billing with discounts, and admin operations using file-based persistence and Windows Forms GUI.",
+    "imageUrl": "/images/SupermartManagement.png",
+    "gitHubUrl": "https://github.com/SamiUrRehman065/SupermartManagementSystem",
+    "demoUrl": null,
+    "techStacks": [
+      { "name": "C++/CLI", "logoUrl": "/images/CPlus.png" },
+      { "name": ".NET Framework", "logoUrl": "/images/NET.webp" },
+      { "name": "Windows Forms", "logoUrl": "/images/WindowsForm.png" },
+      { "name": "Text Files (.txt)", "logoUrl": "/images/Files.png" },
+      { "name": "Git + GitHub", "logoUrl": "/images/VersionControl.webp" }
+    ]
+  },
+  {
+    "name": "Computer Programming Journey — Beginner C++ Projects",
+    "description": "A curated collection of beginner-level C++ programs from my first semester. Includes math, logic, conversion tools, simulations, file I/O, and basic data structures. Demonstrates step-by-step learning from syntax to building small real-world systems.",
+    "imageUrl": "/images/ComputerProgrammingJourney.png",
+    "gitHubUrl": "https://github.com/SamiUrRehman065/ComputerProgrammingJourney",
+    "demoUrl": null,
+    "techStacks": [
+      { "name": "C++", "logoUrl": "/images/CPlus.png" },
+      { "name": "Console Applications", "logoUrl": "/images/Console.png" },
+      { "name": "File I/O", "logoUrl": "/images/Files.png" },
+      { "name": "Data Structures", "logoUrl": "/images/DSA.png" },
+      { "name": "Git + GitHub", "logoUrl": "/images/VersionControl.webp" }
+    ]
+  }
+]

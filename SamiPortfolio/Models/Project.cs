@@ -1,12 +1,23 @@
-﻿namespace SamiPortfolio.Models
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace SamiPortfolio.Models;
+
+public class Project
 {
-    public class Project
-    {
-        public string Name { get; set; }
-        public string Description { get; set; }
-        public string ImageUrl { get; set; }
-        public string GitHubUrl { get; set; }
-        public string DemoUrl { get; set; }
-        public List<TechStack> TechStacks { get; set; }
-    }
+    [Required]
+    public required string Name { get; set; }
+
+    [Required]
+    public required string Description { get; set; }
+
+    [Required]
+    public required string ImageUrl { get; set; }
+
+    [Url]
+    public required string GitHubUrl { get; set; }
+
+    [Url]
+    public string? DemoUrl { get; set; }
+
+    public List<TechStack> TechStacks { get; set; } = [];
 }
