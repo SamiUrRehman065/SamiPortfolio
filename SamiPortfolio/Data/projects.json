@@ -54,7 +54,7 @@
     ]
   },
   {
-    "name": "SafeVault — Secure User Management System",
+    "name": "SafeVault Secure User Management System",
     "description": "A secure, modular ASP.NET Core web application for managing users, roles, and profiles with role-based access control, session-aware authentication, and admin-level activation/deactivation. Built with Identity Framework, EF Core, and Bootstrap, it provides robust security measures, real-time validation, and responsive UI for professional-grade user administration.",
     "imageUrl": "/images/SafeVault.jpeg",
     "gitHubUrl": "https://github.com/SamiUrRehman065/SafeVault",
@@ -91,7 +91,7 @@
     ]
   },
   {
-    "name": "EventEase — Blazor Event Management App",
+    "name": "EventEase Blazor Event Management App",
     "description": "A sleek, scalable Blazor (.NET 8) web application for event organizers and attendees, offering smooth browsing, registration, smart validation, and fully responsive design with production-ready polish.",
     "imageUrl": "/images/EventEase.jpeg",
     "gitHubUrl": "https://github.com/SamiUrRehman065/EventEase",
@@ -152,7 +152,7 @@
     ]
   },
   {
-    "name": "Computer Programming Journey — Beginner C++ Projects",
+    "name": "Computer Programming Journey ï¿½ Beginner C++ Projects",
     "description": "A curated collection of beginner-level C++ programs from my first semester. Includes math, logic, conversion tools, simulations, file I/O, and basic data structures. Demonstrates step-by-step learning from syntax to building small real-world systems.",
     "imageUrl": "/images/ComputerProgrammingJourney.png",
     "gitHubUrl": "https://github.com/SamiUrRehman065/ComputerProgrammingJourney",
